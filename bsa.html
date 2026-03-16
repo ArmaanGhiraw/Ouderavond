@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="description" content="Bindend Studie Advies (BSA) informatie" />
+  <meta name="theme-color" content="#1B2923" />
+  <title>BSA - Techniek College</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@100..900&display=swap" />
+  <link href="https://fonts.cdnfonts.com/css/made-outer-sans-alt" rel="stylesheet">
+  <link href='https://fonts.googleapis.com/css?family=Playfair Display' rel='stylesheet'>           
+</head>
+<body>
+<!-- header -->
+
+
+<header>
+  <a href="index.html" aria-label="Techniek College Home">
+    <img class="logo" src="./images/logo-techniek-college.png" alt="Techniek College Logo" />
+  </a>
+  
+  <button class="burger-menu" id="burgerBtn" aria-label="Navigatiemenu" aria-expanded="false" aria-controls="navMenu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  
+  <nav class="navbar" id="navMenu" role="navigation" aria-label="Hoofdnavigatie">
+    <ul class="navlinks">
+      <li><a href="overmij.html">Over Mij</a></li>
+      <li><a href="Examenplan.html">Examen Plan</a></li>
+      <li class="current"><a href="#">BSA</a></li>
+      <li class="has-submenu">
+        <a href="#" aria-haspopup="true" aria-expanded="false">Leermiddelen</a>
+        <ul class="submenu">
+          <li><a href="canvas.html">Canvas</a></li>
+          <li><a href="eduarte.html">Eduarte</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<!-- main -->
+<main>
+  <div class="examenplan-container">
+    <h2 class="tekst-titel3">Bindend Studie Advies</h2>
+    <br>
+    <br>
+    <div class="examenplan-content">
+        <!-- box 1 -->
+      <div class="tekst-blok-bsa">
+        <h1 class="examenplan-tekst">1. Wat is het BSA?</h1>
+        <p>Het bindend studieadvies (BSA) is een advies dat een student in het eerste studiejaar krijgt. Het bepaalt of een student door mag gaan met de opleiding.</p>
+       
+    </div>
+       <!-- box 2 -->
+      <div class="tekst-blok-bsa">
+        <h1 class="examenplan-tekst">2. Hoe werkt het?</h1>
+        <ul class="examen-box-lijst">
+   <li>In het eerste jaar volgen studenten lessen, opdrachten en toetsen.</li>
+        <li>De resultaten en studiehouding worden regelmatig besproken met de studieloopbaanbegeleider (SLB’er).</li>
+        <li>In januari krijgen studenten een voorlopig advies (signaal: positief of risico).</li>
+        <li>In juni volgt het definitieve advies</li>
+      </ul> 
+    </div>
+      <!--box 3-->
+      <div class="tekst-blok-bsa">
+        <h1 class="examenplan-tekst">3. Mogelijke uitkomsten</h1>
+        <p>Om mijn diploma te behalen, moet ik voldoen aan de volgende criteria:</p>
+        <ul class="examen-box-lijst">
+        <li>✅ <strong>Positief advies / </strong> → Student mag door met de opleiding.</li>
+        <li>⚠️ <strong>BSA-uitstel /</strong>  → Geeft je extra tijd om de vereiste studiepunten te behalen en voorkomt dat je direct moet stoppen.</li>
+        <li>❌ <strong>Negatief advies /</strong> → Student kan de opleiding niet vervolgen, school helpt bij het zoeken naar een andere opleiding.</li>
+      </ul> 
+    </div>
+ 
+  <!-- Box 4-->
+  <div class="tekst-blok-bsa">
+    <h1 class="examenplan-tekst">4. Eisen voor een positief BSA</h1>
+    <ul>
+      <li><strong>📊 Resultaten </strong> - voldoende cijfers voor vakken en examens.</li>
+      <li><strong>🎓 Studie- en beroepshouding</strong> - inzet, motivatie, samenwerking.</li>
+      <li><strong>⏰ Aanwezigheid</strong> - voldoende aanwezig in de lessen.</li>
+    </ul>
+  </div>
+  </div>
+</main>
+<!-- footer -->
+<footer>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h4>Contact</h4>
+      <p>📧 techniekinfopunt@tcrmbo.nl</p>
+      <p>📞 Telefoon: 088 945 45 00</p>
+      <p>📍 Jan Ligthartstraat 250</p>
+    </div>
+
+    <div class="footer-section">
+      <h4>Links</h4>
+      <ul>
+        <li><a href="https://www.zadkine.nl">Zadkine</a></li>
+        <li><a href="https://edu.zadkine.nl">Eduarte</a></li>
+        <li><a href="https://canvas.zadkine.nl">Canvas</a></li>
+      </ul>
+    </div>
+    
+    <div class="footer-section">
+      <h4>Volg Ons</h4>
+      <div class="social-links">
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Facebook</a>
+      </div>
+    </div>
+    
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

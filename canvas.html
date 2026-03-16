@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="description" content="Canvas leerplatform informatie" />
+  <meta name="theme-color" content="#1B2923" />
+  <title>Canvas - Techniek College</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@100..900&display=swap" />
+  <link href="https://fonts.cdnfonts.com/css/made-outer-sans-alt" rel="stylesheet">
+  <link href='https://fonts.googleapis.com/css?family=Playfair Display' rel='stylesheet'>           
+</head>
+<body>
+<!-- header -->
+
+
+<header>
+  <a href="index.html" aria-label="Techniek College Home">
+    <img class="logo" src="./images/logo-techniek-college.png" alt="Techniek College Logo" />
+  </a>
+  
+  <button class="burger-menu" id="burgerBtn" aria-label="Navigatiemenu" aria-expanded="false" aria-controls="navMenu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  
+  <nav class="navbar" id="navMenu" role="navigation" aria-label="Hoofdnavigatie">
+    <ul class="navlinks">
+      <li><a href="overmij.html">Over Mij</a></li>
+      <li><a href="Examenplan.html">Examen Plan</a></li>
+      <li><a href="bsa.html">BSA</a></li>
+      <li class="has-submenu">
+        <a class="current" href="#" aria-haspopup="true" aria-expanded="false">Leermiddelen</a>
+        <ul class="submenu">
+          <li class="current"><a href="canvas.html">Canvas</a></li>
+          <li><a href="eduarte.html">Eduarte</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<!-- main -->
+<main>
+    <div class="examenplan-container">
+        <h2 class="tekst-titel3">Canvas</h2>
+        <br>
+        <br>
+    <div class="examenplan-content canvas-grid">
+            <!-- Box 1-->
+            <div class="tekst-blok-bsa">
+                <h1 class="examenplan-tekst">1. Wat is Canvas?</h1>
+                <p>Canvas is het digitale leerplatform van onze opleiding. Studenten gebruiken het dagelijks voor hun vakken, opdrachten en communicatie met docenten. Het is de centrale plek waar al het lesmateriaal, de opdrachten en het contact plaatsvinden.</p>
+            </div>
+            
+            <!-- Box 2-->
+            <div class="tekst-blok-bsa">
+                <h1 class="examenplan-tekst">2. Belangrijke functies</h1>
+                <ul>
+                    <h3>📚 Cursussen</h3>
+                    <li>Elke opleiding of vak heeft een eigen digitale omgeving met lesmateriaal, opdrachten en informatie.</li>
+                    <h3>🎯 Leerdoelen en planning</h3>
+                    <li>Per cursus staan de leerdoelen, opdrachten en deadlines overzichtelijk vermeld, zodat studenten precies weten wat er van hen verwacht wordt.</li>
+                    <h3>📆 Kalender</h3>
+                    <li>Alle deadlines, inlevermomenten en afspraken worden automatisch samengevoegd in één overzichtelijke kalender.</li>
+                    <h3>📩 Communicatie</h3>
+                    <li>Via de ingebouwde inbox kunnen studenten berichten sturen naar docenten en medestudenten.</li>
+                </ul>
+            </div>
+            
+            <!-- Box 3-->
+            <div class="tekst-blok-bsa">
+                <h1 class="examenplan-tekst">3. Hoe gebruik je Canvas?</h1>
+                <ul>
+                    <li>🌐 <strong>Inloggen</strong> Ga naar de Canvas-website van het Techniek College en log in met je studentgegevens.</li>
+                    <li>📚 <strong>Cursussen bekijken</strong> Klik op je cursussen om lesmateriaal, opdrachten en mededelingen te bekijken.</li>
+                    <li>📝 <strong>Opdrachten maken</strong> Volg de instructies in de cursus om opdrachten te voltooien en in te leveren.</li>
+                    <li>📅 <strong>Kalender gebruiken</strong> Check regelmatig je kalender voor aankomende deadlines en afspraken.</li>
+                    <li>📩 <strong>Communiceren</strong> Gebruik de inbox om vragen te stellen aan docenten of samen te werken met medestudenten.</li>
+            </div>
+            
+      <!-- Box 4-->
+      <div class="tekst-blok-bsa">
+        <h1 class="examenplan-tekst">4. Waarom Canvas belangrijk is</h1>
+         <p>Canvas helpt studenten om zelfstandig en gestructureerd te leren. Ze leren hun eigen werk te plannen, hun voortgang te volgen en verantwoordelijkheid te nemen voor hun leerproces.
+Daarnaast bevordert Canvas de samenwerking en communicatie tussen student, docent en ouder. Alles is digitaal inzichtelijk en altijd up-to-date zo weet iedereen waar de student staat in zijn of haar leertraject.</p>
+      </div>
+
+    </div>
+  </div> 
+
+</main>
+<!-- footer -->
+<footer>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h4>Contact</h4>
+      <p>📧 techniekinfopunt@tcrmbo.nl</p>
+      <p>📞 Telefoon: 088 945 45 00</p>
+      <p>📍 Jan Ligthartstraat 250</p>
+    </div>
+
+    <div class="footer-section">
+      <h4>Links</h4>
+      <ul>
+        <li><a href="https://www.zadkine.nl">Zadkine</a></li>
+        <li><a href="https://edu.zadkine.nl">Eduarte</a></li>
+        <li><a href="https://canvas.zadkine.nl">Canvas</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Volg Ons</h4>
+      <div class="social-links">
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Facebook</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

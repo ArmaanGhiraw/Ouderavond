@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="description" content="Over mij - Software Developer student" />
+  <meta name="theme-color" content="#1B2923" />
+  <title>Over Mij - Techniek College</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@100..900&display=swap" />
+  <link href="https://fonts.cdnfonts.com/css/made-outer-sans-alt" rel="stylesheet">
+   <link href='https://fonts.googleapis.com/css?family=Playfair Display' rel='stylesheet'>          
+</head>
+<body>
+<!-- header -->
+
+
+<header>
+  <a href="index.html" aria-label="Techniek College Home">
+    <img class="logo" src="./images/logo-techniek-college.png" alt="Techniek College Logo" />
+  </a>
+  
+  <button class="burger-menu" id="burgerBtn" aria-label="Navigatiemenu" aria-expanded="false" aria-controls="navMenu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  
+  <nav class="navbar" id="navMenu" role="navigation" aria-label="Hoofdnavigatie">
+    <ul class="navlinks">
+      <li class="current"><a href="overmij.html">Over Mij</a></li>
+      <li><a href="Examenplan.html">Examen Plan</a></li>
+      <li><a href="bsa.html">BSA</a></li>
+      <li class="has-submenu">
+        <a href="#" aria-haspopup="true" aria-expanded="false">Leermiddelen</a>
+        <ul class="submenu">
+          <li><a href="canvas.html">Canvas</a></li>
+          <li><a href="eduarte.html">Eduarte</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<!-- main -->
+<main>
+  <h1 class="tekst-titel3">Over Mij</h1>
+  <section class="section about">
+    <h2>Over mij</h2>
+    <div class="about-content">
+      <img src="./images/armaan.jpg" alt="Foto van Armaan" class="profile-photo">
+      <p>
+        Hoi, Mijn naam is <strong>Armaan</strong> en ik ben een eerstejaars student aan het <strong>Techniek College Rotterdam</strong>. 
+        Ik volg de opleiding <strong>Software Developer</strong> omdat ik het leuk vind om met computers te werken en te leren hoe programma’s en websites worden gemaakt.
+      </p>
+    </div>
+  </section>
+
+  <section class="section interests">
+    <h3>Mijn interesses</h3>
+    <p>
+      In mijn vrije tijd hou ik van <strong>gamen</strong>, <strong>muziek maken</strong> en soms werk ik aan kleine projecten om meer te leren over programmeren. 
+      Ik vind het interessant hoe je met code dingen kunt maken die echt werken.
+    </p>
+  </section>
+
+  <section class="section learning">
+    <h3>Wat ik wil leren</h3>
+    <p>
+      Omdat ik nog nieuw ben in deze opleiding, wil ik vooral ontdekken wat ik allemaal kan doen met softwareontwikkeling. 
+      Ik wil beter worden in <strong>HTML, CSS en JavaScript</strong>.
+    </p>
+  </section>
+</main>
+
+<!-- footer -->
+<footer role="contentinfo">
+  <div class="footer-content">
+    <section class="footer-section">
+      <h3>Contact</h3>
+      <p>📧 <a href="mailto:techniekinfopunt@tcrmbo.nl">techniekinfopunt@tcrmbo.nl</a></p>
+      <p>📞 <a href="tel:+31889454500">Telefoon: 088 945 45 00</a></p>
+      <p>📍 Jan Ligthartstraat 250</p>
+    </section>
+
+    <section class="footer-section">
+      <h3>Links</h3>
+      <ul>
+        <li><a href="https://www.zadkine.nl" target="_blank" rel="noopener">Zadkine</a></li>
+        <li><a href="https://edu.zadkine.nl" target="_blank" rel="noopener">Eduarte</a></li>
+        <li><a href="https://canvas.zadkine.nl" target="_blank" rel="noopener">Canvas</a></li>
+      </ul>
+    </section>
+
+    <section class="footer-section">
+      <h3>Volg Ons</h3>
+      <div class="social-links">
+        <a href="#" title="Instagram">Instagram</a>
+        <a href="#" title="LinkedIn">LinkedIn</a>
+        <a href="#" title="Facebook">Facebook</a>
+      </div>
+    </section>
+
+  </div>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

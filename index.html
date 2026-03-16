@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="description" content="Techniek College - Informatie Ouderavond" />
+  <meta name="theme-color" content="#1B2923" />
+  <title>Welkom - Ouderavond</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@100..900&display=swap" />
+  <link href="https://fonts.cdnfonts.com/css/made-outer-sans-alt" rel="stylesheet">
+  <link href='https://fonts.googleapis.com/css?family=Playfair Display' rel='stylesheet'>           
+</head>
+<body>
+<!-- header -->
+<header>
+  <a href="index.html" aria-label="Techniek College Home">
+    <img class="logo" src="./images/logo-techniek-college.png" alt="Techniek College Logo" />
+  </a>
+
+  <button class="burger-menu" id="burgerBtn" aria-label="Navigatiemenu" aria-expanded="false" aria-controls="navMenu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav class="navbar" id="navMenu" role="navigation" aria-label="Hoofdnavigatie">
+    <ul class="navlinks">
+  
+      <li><a href="overmij.html">Over mij</a></li>
+      <li><a href="Examenplan.html">Examen Plan</a></li>
+      <li><a href="bsa.html">BSA</a></li>
+      <li class="has-submenu">
+        <a href="#" aria-haspopup="true" aria-expanded="false">Leermiddelen</a>
+        <ul class="submenu">
+          <li><a href="canvas.html">Canvas</a></li>
+          <li><a href="eduarte.html">Eduarte</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<!-- main -->
+<main role="main">
+  <div class="tekst-container">
+    <h1 class="tekst-titel">Welkom</h1>
+    <h2 class="tekst-titel2">Informatie Ouderavond</h2>
+    <article class="tekst-blok">
+      <img src="./images/tcr.jpg" alt="Techniek College Rotterdam gebouw" class="tcrgebouw">
+      <p>
+        Op deze website vindt u alle belangrijke informatie over mijn opleiding aan het Techniek College. Hier leest u meer over mijn studie, het bindend studieadvies (BSA), het examenplan en ik vertel u wat Eduarte en Canvas is en wat je ermee kunt doen.
+      </p>
+    </article>
+  </div>
+</main>
+
+
+
+
+
+
+</main>
+<!-- footer -->
+<footer role="contentinfo">
+  <div class="footer-content">
+    <section class="footer-section">
+      <h3>Contact</h3>
+      <p>📧 <a href="mailto:techniekinfopunt@tcrmbo.nl">techniekinfopunt@tcrmbo.nl</a></p>
+      <p>📞 <a href="tel:+31889454500">Telefoon: 088 945 45 00</a></p>
+      <p>📍 Jan Ligthartstraat 250</p>
+    </section>
+
+    <section class="footer-section">
+      <h3>Links</h3>
+      <ul>
+        <li><a href="https://www.zadkine.nl" target="_blank" rel="noopener">Zadkine</a></li>
+        <li><a href="https://edu.zadkine.nl" target="_blank" rel="noopener">Eduarte</a></li>
+        <li><a href="https://canvas.zadkine.nl" target="_blank" rel="noopener">Canvas</a></li>
+      </ul>
+    </section>
+    
+    <section class="footer-section">
+      <h3>Volg Ons</h3>
+      <div class="social-links">
+        <a href="#" title="Instagram">Instagram</a>
+        <a href="#" title="LinkedIn">LinkedIn</a>
+        <a href="#" title="Facebook">Facebook</a>
+      </div>
+    </section>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

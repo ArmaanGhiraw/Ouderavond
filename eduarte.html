@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="description" content="Eduarte studentinformatiesysteem" />
+  <meta name="theme-color" content="#1B2923" />
+  <title>Eduarte - Techniek College</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@100..900&display=swap" />
+  <link href="https://fonts.cdnfonts.com/css/made-outer-sans-alt" rel="stylesheet">
+  <link href='https://fonts.googleapis.com/css?family=Playfair Display' rel='stylesheet'>           
+</head>
+<body>
+<!-- header -->
+
+
+<header>
+  <a href="index.html" aria-label="Techniek College Home">
+    <img class="logo" src="./images/logo-techniek-college.png" alt="Techniek College Logo" />
+  </a>
+  
+  <button class="burger-menu" id="burgerBtn" aria-label="Navigatiemenu" aria-expanded="false" aria-controls="navMenu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  
+  <nav class="navbar" id="navMenu" role="navigation" aria-label="Hoofdnavigatie">
+    <ul class="navlinks">
+      <li><a href="overmij.html">Over Mij</a></li>
+      <li><a href="Examenplan.html">Examen Plan</a></li>
+      <li><a href="bsa.html">BSA</a></li>
+      <li class="has-submenu">
+        <a href="#" aria-haspopup="true" aria-expanded="false">Leermiddelen</a>
+        <ul class="submenu">
+          <li><a href="canvas.html">Canvas</a></li>
+          <li class="current"><a href="eduarte.html">Eduarte</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<!-- main -->
+<main>
+    <div class="examenplan-container">
+        <h2 class="tekst-titel3">Eduarte</h2>
+        <br>
+        <br>
+        <div class="examenplan-content">
+            <!-- Box 1 -->
+            <div class="tekst-blok-bsa">
+                <h1 class="examenplan-tekst">1. Wat is Eduarte?</h1>
+                <p>Eduarte is het centrale studentinformatiesysteem van het Techniek College Rotterdam. Het helpt je bij het volgen van je studievoortgang.</p>
+                <ul>
+                    <li>📊 <strong>Administratie</strong> Persoonlijke gegevens & inschrijving</li>
+                    <li>📱 <strong>Toegang</strong> Via website of Eduarte app</li>
+                    <li>🔐 <strong>Veilig</strong> Beschermde studentgegevens</li>
+                </ul>
+            </div>
+            
+            <!-- Box 2-->
+            <div class="tekst-blok-bsa">
+                <h1 class="examenplan-tekst">2. Belangrijke functies</h1>
+                <ul>
+                    <li>📅 <strong>Rooster</strong> Je actuele lesrooster & wijzigingen</li>
+                    <li>📝 <strong>Cijfers</strong> Actueel overzicht van je resultaten</li>
+                    <li>📍 <strong>Aanwezigheid</strong> Je presentie-registratie</li>
+                    <li>📫 <strong>Berichten</strong> Communicatie met docenten</li>
+                    <li>📊 <strong>Voortgang</strong> Studieresultaten & ontwikkeling</li>
+                </ul>
+            </div>
+            
+            <!-- Box 3-->
+            <div class="tekst-blok-bsa">
+                <h1 class="examenplan-tekst">3. Hoe gebruik je Eduarte?</h1>
+                <ul>
+                    <li>🔑 <strong>Inloggen</strong> Via school-account of Eduarte app</li>
+                    <li>📱 <strong>App downloaden</strong> 'Eduarte Student' in app stores</li>
+                    <li>⚙️ <strong>Instellingen</strong> Meldingen aan/uit zetten</li>
+                    <li>❓ <strong>Help nodig?</strong> Vraag je SLB'er of Servicedesk</li>
+                </ul>
+            </div>
+            
+            <!-- Box 4-->
+            <div class="tekst-blok-bsa">
+                <h1 class="examenplan-tekst">4. Tips voor gebruik</h1>
+                <ul>
+                    <li>🔔 <strong>Meldingen</strong> Zet pushberichten aan voor roosterwijzigingen</li>
+                    <li>📊 <strong>Controle</strong> Check wekelijks je aanwezigheid en cijfers</li>
+                    <li>📱 <strong>App vs Web</strong> App voor snelle checks, website voor details</li>
+                    <li>💡 <strong>Pro tip</strong> Bookmark de Eduarte login op je telefoon</li>
+                </ul>
+            </div>
+
+            <!--Box 5 + video -->
+            <div class="tekst-blok-bsa video-blok">
+                <h1 class="examenplan-tekst">5. Video Handleiding</h1>
+                <p>Bekijk deze korte video over hoe je Eduarte optimaal kunt gebruiken:</p>
+                <video width="100%" autoplay loop muted playsinline controls>
+                    <source src="../Ouderavond/images/eduarte.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+</main>
+<!-- footer -->
+<footer>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h4>Contact</h4>
+      <p>📧 techniekinfopunt@tcrmbo.nl</p>
+      <p>📞 Telefoon: 088 945 45 00</p>
+      <p>📍 Jan Ligthartstraat 250</p>
+    </div>
+
+    <div class="footer-section">
+      <h4>Links</h4>
+      <ul>
+        <li><a href="https://www.zadkine.nl">Zadkine</a></li>
+        <li><a href="https://edu.zadkine.nl">Eduarte</a></li>
+        <li><a href="https://canvas.zadkine.nl">Canvas</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Volg Ons</h4>
+      <div class="social-links">
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Facebook</a>
+      </div>
+    </div>
+
+  </div>\n</footer>\n\n<script src=\"script.js\"></script>\n</body>\n</html>
